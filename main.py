@@ -167,7 +167,7 @@ while True :
             fill_rect(0, 0, 500, 500, white)
             draw_string("End", 0, 0)
             if valide(grid) :
-                draw_string("Gagné !", 0, 0, white, green)
+                draw_string("Gagné !", 0, 10, white, green)
             else :
                 draw_string("Perdu !", 0, 10, white, red)
             while True : pass
